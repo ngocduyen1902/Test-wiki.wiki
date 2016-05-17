@@ -1,4 +1,4 @@
-# Sharing file in android ((Sharing App)
+# Sharing file in android (Sharing App)
 
 ### :blue_book: **Step 1** create new project
 
@@ -17,7 +17,7 @@
 
 ```
 
-:pushpin: Read more code of file `AndroidManifest.xml` at [here](https://github.com/ngocduyen1902/sharing-file/blob/7b2b4e9a2b30be64cc395a03ce01248d4154b51d/demo1/app/src/main/java/com/example/ngocduyen/demo1/MainActivity.java)
+:pushpin: Read more code of file `AndroidManifest.xml` at [here](https://github.com/ngocduyen1902/sharing-file/blob/master/demo1/app/src/main/AndroidManifest.xml)
 
 ### :orange_book:**Step 3** config file  `MainActivity.java`
 
@@ -142,7 +142,7 @@ finish();
 
 ```
 
-:pushpin: Read more code of file `MainActivity.java` at [here]()
+:pushpin: Read more code of file `MainActivity.java` at [here](https://github.com/ngocduyen1902/sharing-file/blob/master/demo1/app/src/main/java/com/example/ngocduyen/demo1/MainActivity.java)
 
 
 ### :notebook: **Step 4** config file  *activity_main.xml*
